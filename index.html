@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play all five AI worlds | Mr Patch Day</title>
+<meta name="description" content="Play the five browser games from Mr Patch Day’s Minecraft experiment. One prompt, five Claude effort levels. Desktop, keyboard and mouse.">
+<meta name="theme-color" content="#121518">
+<meta property="og:image" content="https://lazyboy1234.github.io/five-ai-worlds/max.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#121518;color:#fafafa;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+main{width:min(1320px,92%);margin:auto;padding:clamp(22px,4vw,54px) 0 32px}
+header,footer,.title,.facts,.play,.level{display:flex;align-items:center}
+header,footer,.facts,.play{justify-content:space-between}
+header{border-bottom:1px solid #363a3e;padding-bottom:18px}
+.title{font-size:18px;font-weight:850;gap:12px;letter-spacing:-.6px}
+a{color:inherit;text-underline-offset:4px}
+.title{text-decoration:none}
+.title:before{content:'';display:block;width:13px;height:13px;background:#ffd92e;box-shadow:6px -6px #fff;transform:translateY(2px)}
+small,.level,.facts,.play{font:700 12px/1.35 ui-monospace,Consolas,monospace;letter-spacing:.04em;text-transform:uppercase}
+small{color:#bec3c9}
+h1{font-size:clamp(40px,5.8vw,86px);font-weight:900;letter-spacing:-.059em;line-height:1.04;margin:clamp(30px,4vw,54px) 0 12px;text-wrap:balance}
+h1 span{color:#ffd92e}
+p{color:#c9cdd2;margin:0;max-width:740px}
+.intro{font-size:clamp(16px,1.6vw,20px)}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:32px 0 28px}
+nav a{background:#202429;border:1px solid #41464e;border-radius:10px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-width:0}
+nav a:hover{border-color:var(--c);background:#292f35}
+a:focus-visible{outline:3px solid white;outline-offset:4px}
+img{width:100%;display:block;object-fit:cover;aspect-ratio:1.35}
+.info{padding:16px;flex:auto;display:flex;flex-direction:column}
+.facts{gap:4px;color:#c5cad3;flex-wrap:wrap}
+.level{color:var(--c);gap:8px}
+.level:before{content:"";width:9px;height:9px;background:currentColor}
+h2{margin:12px 0 24px;letter-spacing:-.035em;line-height:1.1;font-size:clamp(20px,1.65vw,24px)}
+.play{margin-top:auto;padding:10px 14px;border-radius:5px;color:#11161e;font-size:14px;background:var(--c)}
+.play b{font:900 19px/1 Arial}
+.controls{display:flex;flex-wrap:wrap;gap:10px 24px;margin:14px 0 32px;font-size:14px;color:#d5dae2}
+kbd{display:inline-block;background:#282d33;color:#fff;border:1px solid #454c53;border-bottom-width:2px;padding:2px 6px;border-radius:4px;font:600 13px/1.5 ui-monospace,monospace}
+footer{gap:16px;border-top:1px solid #363a3e;padding-top:16px;font-size:13px;flex-wrap:wrap}
+footer a{color:#ffd92e}
+@media(max-width:1020px){nav{grid-template-columns:repeat(6,minmax(0,1fr))}nav a{grid-column:span 2}nav a:nth-child(n+4){grid-column:span 3}img{aspect-ratio:1.87}}
+@media(max-width:660px){nav{display:flex;flex-direction:column;gap:10px;margin:22px 0}nav a{display:grid;grid-template-columns:36% 1fr}img{height:100%;aspect-ratio:auto;min-height:126px}.info{padding:12px}.facts,.level{font-size:11px}.play{background:none;color:var(--c);padding:0}h2{margin:8px 0 12px}.title{font-size:16px}small{font-size:11px}h1 span{display:block}.controls{gap:9px 16px}}
+</style>
+</head>
+<body><main>
+<header><a class="title" href="https://www.youtube.com/@mrpatchday">Mr Patch Day</a><small>Episode 02</small></header>
+<h1>One prompt. <span>Five worlds.</span></h1>
+<p class="intro">I asked Claude to build Minecraft five times. I changed only the effort setting. Pick a world and try it with a keyboard and mouse.</p>
+<nav aria-label="Choose a game">
+<a href="./low/" style="--c:#28dfc6"><img src="low.jpg" alt=""><div class="info"><div class="facts"><span class="level">Low</span>14 min</div><h2>Hollowdusk</h2><span class="play">Play <b aria-hidden="true">→</b></span></div></a>
+<a href="./medium/" style="--c:#57caff"><img src="medium.jpg" alt=""><div class="info"><div class="facts"><span class="level">Medium</span>17 min</div><h2>Duskhold</h2><span class="play">Play <b aria-hidden="true">→</b></span></div></a>
+<a href="./high/" style="--c:#ffda32"><img src="high.jpg" alt=""><div class="info"><div class="facts"><span class="level">High</span>24 min</div><h2>Hearth &amp; Hollow</h2><span class="play">Play <b aria-hidden="true">→</b></span></div></a>
+<a href="./xhigh/" style="--c:#ff9f36"><img src="xhigh.jpg" alt=""><div class="info"><div class="facts"><span class="level">Extra High</span>56 min</div><h2>Wickwild</h2><span class="play">Play <b aria-hidden="true">→</b></span></div></a>
+<a href="./max/" style="--c:#ff6882"><img src="max.jpg" alt=""><div class="info"><div class="facts"><span class="level">Max</span>67 min</div><h2>Gloamstead</h2><span class="play">Play <b aria-hidden="true">→</b></span></div></a>
+</nav>
+<p>The times show how long each build took. Max hit the usage limit, but you can still play it.</p>
+<div class="controls">
+<span><kbd>WASD</kbd> Move</span><span><kbd>Mouse</kbd> Look</span><span><kbd>Left click</kbd> Mine</span><span><kbd>Right click</kbd> Place</span><span><kbd>E</kbd> Inventory</span><span><kbd>Space</kbd> Jump</span><span><kbd>Esc</kbd> Release mouse</span>
+</div>
+<footer><p>Fan experiment. Not an official Minecraft product or affiliated with Mojang or Microsoft.</p><a href="https://www.youtube.com/@mrpatchday">Watch Mr Patch Day on YouTube</a></footer>
+</main></body></html>
